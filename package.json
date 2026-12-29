@@ -1,9 +1,14 @@
 {
   "name": "dsh-naiwa-pet",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "奶蛙梗桌宠：黄色小龙 + 青蛙脸的抽象桌宠，任务完成时播放网络奶蛙原声大笑。",
+  "keywords": ["dsh", "deepseek", "desktop-pet", "meme", "plugin"],
+  "repository": { "type": "git", "url": "git+https://github.com/Demon4999/dsh-naiwa-pet.git" },
+  "homepage": "https://github.com/Demon4999/dsh-naiwa-pet#readme",
+  "bugs": { "url": "https://github.com/Demon4999/dsh-naiwa-pet/issues" },
+  "publishConfig": { "access": "public" },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
